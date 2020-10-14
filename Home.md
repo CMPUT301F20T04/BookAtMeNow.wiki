@@ -1,3 +1,8 @@
 Welcome to the BookAtMeNow wiki!
 
 Team member names:
+Jeanne Coleongco
+
+
+UI Mockup Additional Link: 
+https://www.figma.com/file/S3MWQEOUt9pHmLDFypkpNH/BookAtMeNow?node-id=0%3A1
