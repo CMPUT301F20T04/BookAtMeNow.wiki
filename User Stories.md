@@ -2,7 +2,9 @@
   All of the user stories, evaluated based on our current understanding of Java for Android, are listed <a href="https://github.com/CMPUT301F20T04/BookAtMeNow/projects/1">here</a>. This page can also be found by clicking the <b>Projects</b> button at the top of your screen.
 </p>
 
-<img src="Images\projects_tab_direction.png">
+<p align="center">
+  <img src="Images\projects_tab_direction.png" />
+</p>
 
 <p>
   <h3>Definitions</h3>
