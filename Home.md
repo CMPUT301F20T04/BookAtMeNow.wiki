@@ -3,6 +3,7 @@ Welcome to the BookAtMeNow wiki!
 Team member names:
 Jeanne Coleongco
 Jordon Ogonoski
+Warren Stix
 
 
 UI Mockup Additional Link: 
