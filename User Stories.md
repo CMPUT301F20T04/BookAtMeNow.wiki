@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="/Images/projects_tab_direction.png">
+  <img src="/Images/projectsTabDirection.png">
 </p>
 
 <p>
