@@ -6,4 +6,4 @@ Jordon Ogonoski\
 Warren Stix\
 Nikita Zalazetski\
 Josh Irwin\
-Corbin Schmidt\
+Corbin Schmidt
