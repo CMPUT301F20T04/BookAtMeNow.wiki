@@ -4,17 +4,17 @@
 
 <table>
   <tr>
-    <td>
+    <td valign="top">
       <h3>Login</h3>
       <img src="Images/UI_Screens/login.png" height="355 width="200"/>
       <p>Screen where users can either login with an existing account or choose to create an account.</p>
     </td>
-    <td>
+    <td valign="top">
       <h3>Signup / Edit Profile</h3>
       <img src="Images/UI_Screens/signup-edit.png" height="355 width="200"/>
       <p>Screen where users can create a new account, or edit their existing account.</p>
     </td>
-    <td>
+    <td valign="top">
       <h3>Profile</h3>
       <img src="Images/UI_Screens/profile.png" height="355 width="200"/>
       <p>Screen where a user can view the account of another user</p>
