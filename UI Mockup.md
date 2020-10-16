@@ -17,7 +17,24 @@
     <td>
       <h3>Profile</h3>
       <img src="Images/UI_Screens/profile.png" height="355 width="200"/>
-      <p>Screen where a user can veiw the account of another user</p>
+      <p>Screen where a user can view the account of another user</p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>Home</h3>
+      <img src="Images/UI_Screens/home.png" height="355 width="200"/>
+      <p>Home screen. Shows all books in the system.</p>
+    </td>
+    <td>
+      <h3>My Books</h3>
+      <img src="Images/UI_Screens/my-books.png" height="355 width="200"/>
+      <p>Screen that shows a user their books. Used can use the floating action button to add books.</p>
+    </td>
+    <td>
+      <h3>My Book</h3>
+      <img src="Images/UI_Screens/my-book.png" height="355 width="200"/>
+      <p>Screen for adding a book.</p>
     </td>
   </tr>
 </table>
