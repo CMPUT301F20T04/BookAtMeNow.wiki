@@ -8,6 +8,6 @@
   <h3>Definitions</h3>
   <ul>
   <li>RISK = Importance to the absolute existence of the project, decides at which point in the project's pipeline the feature will be implemented.</li>
-  <li>1/2/3 = Difficulty rating, basic valuation of difficulty; based on the average valuation given by each engineer.</li>
+  <li>Story Points 1/2/3 = Difficulty rating, basic valuation of difficulty; based on the average valuation given by each engineer.</li>
   </ul>
 </p>
