@@ -2,7 +2,7 @@
 <hr>
 <br>
 
-<table bgcolor=#F6F8FA>
+<table>
   <tr>
     <td valign="top">
       <h3>Login</h3>
@@ -84,12 +84,11 @@
     </td>
     <td valign="top">
       <h3>Push Notifications</h3>
-      <img src="Images/UI_Screens/bbook-acceptance-push.png" height="54" width="200"/>
+      <img src="Images/UI_Screens/book-acceptance-push.png" height="54" width="200"/>
       <p>Placeholder</p>
       <br>
-      <img src="Images/UI_Screens/bbook-request-push.png" height="54" width="200"/>
+      <img src="Images/UI_Screens/book-request-push.png" height="54" width="200"/>
       <p>Placeholder</p>
-
     </td>
   </tr>
 </table>
