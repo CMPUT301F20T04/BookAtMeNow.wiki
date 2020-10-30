@@ -18,8 +18,31 @@
 * Clarify details about scanning and pulling from external databases
 * Things to prepare for next week's meeting
     * Josh - Scanner functionality (01.02.01)
-    * Jeanne - Dialog for filtering books, test for User class, make the my books page activity (02.02.01)
+    * Jeanne - Dialog for filtering books, test for User class, make the my books page activity (02.02.01), completed dialog, created result activities and buttons
     * Warren - My book activity (01.06.01)
     * Corbin - Add book activity (01.01.01)
     * Jordon - Work on creating a page to view the location of a book (09.02.01)
     * Nikita - Database handler, push notifications (04.03.01)
+
+**October 29<sup>th</sup>, 2020**
+* Jordon unavailable
+* Discussed formatting
+* Progress check-in
+* For 50%
+    * Login screen
+    * Add new user
+    * Main activity
+    * Add new book
+    * Remove a book
+    * My books
+    * My book
+    * A book
+    * My requests
+    * Book requests
+* Things to prepare for next week's meeting
+    * Josh - Borrow and return
+    * Jeanne - Figure out adding a new user, user adding a book, have main activity show all books
+    * Warren - Update array adapter, continue work on my book activity, UI testing
+    * Corbin - Button to remove a book, change myBook layout, test methods
+    * Jordon - Away
+    * Nikita - Continue DBHandler, myRequests, bookRequests, removeBook
