@@ -46,3 +46,14 @@
     * Corbin - Button to remove a book, change myBook layout, test methods
     * Jordon - Away
     * Nikita - Continue DBHandler, myRequests, bookRequests, removeBook
+
+**November 3<sup>rd</sup>, 2020**
+* 50% checkin
+* Will receive review and comments by the end of the day
+* Tasks for due in two weeks
+    * Josh - placing book request
+    * Jeanne - implement accepting borrowing
+    * Warren - array adapters, UML
+    * Corbin - look for ways to display notifications
+    * Jordon - get photo to db
+    * Nikita - Rework login activity, main activity homo, link scanning isbn, get photo to DB, book saving on DB
