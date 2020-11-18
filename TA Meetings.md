@@ -12,3 +12,7 @@
 **November 3<sup>rd</sup>, 2020**
 * Demoed Halfway Point
 * Should fix UI - fragments recommended
+
+**November 17<sup>th</sup>, 2020**
+* More Halfway point demos
+* At final presentation, each group member should present at least one key feature of the app
