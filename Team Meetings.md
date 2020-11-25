@@ -59,7 +59,7 @@
     * Nikita - Rework login activity, main activity homo, link scanning isbn, get photo to DB, book saving on DB
 
 **November 17<sup>th</sup>, 2020**
-Tasks due following week
+* Tasks due following week
     * Josh - Handover confirmation
     * Jeanne - Edit user activity
     * Warren - Unify and rework UI, try figure out sorting of results
