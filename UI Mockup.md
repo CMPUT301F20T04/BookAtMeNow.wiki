@@ -1,6 +1,4 @@
 <p> This page provides all the possible screens and elements present in the UI for <i>Book at me Now</i>. To access a fully interactive wireframe, please visit <a href="https://www.figma.com/file/S3MWQEOUt9pHmLDFypkpNH/BookAtMeNow?node-id=0%3A1" target="_blank">Figma</a>.</p>
-<hr>
-<br>
 
 <h3>UI Connections</h3>
 <p>For best viewing, please visit our page on <a href="https://www.figma.com/file/S3MWQEOUt9pHmLDFypkpNH/BookAtMeNow?node-id=0%3A1" target="_blank">Figma</a></p>
